@@ -1,16 +1,198 @@
 {
   "manifest_version": "1.0",
   "vault": "aigw-kit-vault",
-  "synced_at": null,
+  "synced_at": "2026-12-17T06:43:59Z",
   "supported_source_types": [
     "git_repo",
     "http_markdown",
     "immutable_spec"
   ],
-  "schema_notes": {
-    "upstreams": "Map of upstream_id -> {source_type, repo_or_url, track_mode, release_tag|commit_sha|etag|spec_version, impacted_modules}",
-    "files": "List of {upstream_id, upstream_path_or_url, local_path, fetched_at, sha256, impacted_modules}"
+  "upstreams": {
+    "anthropic-docs": {
+      "source_type": "http_markdown",
+      "index_url": "https://platform.claude.com/llms.txt",
+      "track_mode": "etag_last_modified_and_sha256",
+      "impacted_modules": [
+        "probe",
+        "proxy",
+        "harness"
+      ]
+    },
+    "openai-docs": {
+      "source_type": "http_markdown",
+      "index_url": "https://developers.openai.com/llms.txt",
+      "track_mode": "etag_last_modified_and_sha256",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    }
   },
-  "upstreams": {},
-  "files": []
+  "files": [
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages.md",
+      "local_path": "raw/anthropic-working-with-messages.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 51028,
+      "sha256": "b928aae98f594386a6cebfae2c2078a556d5d343ee2f6e6ac7e4741e0cf5d61b",
+      "impacted_modules": [
+        "probe",
+        "proxy"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/streaming.md",
+      "local_path": "raw/anthropic-streaming.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 57195,
+      "sha256": "912f9984f208218fe714cafd8264713051a8a81189ca9e3ea539859b35cf4afb",
+      "impacted_modules": [
+        "probe",
+        "proxy"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/extended-thinking.md",
+      "local_path": "raw/anthropic-extended-thinking.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 24369,
+      "sha256": "d5bc6d8b39beafad905f0db30a93b24c4f146dd1d533e9bdbaccdc604de062ea",
+      "impacted_modules": [
+        "probe",
+        "proxy"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.md",
+      "local_path": "raw/anthropic-adaptive-thinking.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 43403,
+      "sha256": "4f194946841eea1fefbe5c4abaf3cd11dd558b3049b574135b476d1199bdf9a3",
+      "impacted_modules": [
+        "probe",
+        "proxy",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/effort.md",
+      "local_path": "raw/anthropic-effort.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 39439,
+      "sha256": "da4fd62ea2ab47ccb088ec09c10e02879fa19cbcd86e13796b80b87103dddc81",
+      "impacted_modules": [
+        "probe",
+        "proxy",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/how-tool-use-works.md",
+      "local_path": "raw/anthropic-tool-use.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 11134,
+      "sha256": "ffb28243399ef14f91048e328ba82be8e98bbcb63a53451f1bd892ed2564ed19",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "anthropic-docs",
+      "upstream_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md",
+      "local_path": "raw/anthropic-prompt-caching.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": null,
+      "size_bytes": 165819,
+      "sha256": "7135e0b9daaded786c2326cd0ecb7a267254d64f86916ef52c6b2e6ac5c35051",
+      "impacted_modules": [
+        "probe",
+        "proxy"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/docs/guides/streaming-responses.md",
+      "local_path": "raw/openai-streaming-responses.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"e502dd450288b4f2dfb90bb02ec9858d\"",
+      "last_modified": "Thu, 17 Dec 2026 06:39:03 GMT",
+      "size_bytes": 8646,
+      "sha256": "1475a9f75d0b3cf2f85371c764134ba2ac4ad0b98a28d71696d4e3e3d7167a46",
+      "impacted_modules": [
+        "probe"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "local_path": "raw/openai-reasoning.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"37d734a1d8cb849ea348a4576fb6b6ed\"",
+      "last_modified": "Thu, 17 Dec 2026 06:40:05 GMT",
+      "size_bytes": 76040,
+      "sha256": "7fad8098f3fc94f5238471e7e8bca9059619117647c4efcb01d4edea46c710d6",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/docs/guides/function-calling.md",
+      "local_path": "raw/openai-function-calling.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"13a7bc6bf8e365ec58c753b7eec3a2f8\"",
+      "last_modified": "Thu, 17 Dec 2026 06:38:37 GMT",
+      "size_bytes": 85295,
+      "sha256": "438b29de6681e05c97103dab404e72c4070e8d97dfcee916439f1f0979bc805c",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/docs/guides/prompt-caching.md",
+      "local_path": "raw/openai-prompt-caching.md",
+      "fetched_at": "2026-12-17T06:43:59Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"9237e18f20bf095a4f74d8d6bca0833d\"",
+      "last_modified": "Thu, 17 Dec 2026 06:37:11 GMT",
+      "size_bytes": 61531,
+      "sha256": "68fb0a314e92aa6deabcb9411963cc3fb126b4c252dadaf9e9c911ced46b9c14",
+      "impacted_modules": [
+        "probe"
+      ]
+    }
+  ]
 }
