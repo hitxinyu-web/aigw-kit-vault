@@ -1,0 +1,11 @@
+.obsidian/workspace*
+.obsidian/cache/
+.knowledge-compiler/
+.trash/
+*.tmp
+*.swp
+__pycache__/
+.DS_Store
+.env
+.env.*
+*.local.*
