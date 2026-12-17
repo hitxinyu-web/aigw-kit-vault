@@ -1,0 +1,16 @@
+{
+  "manifest_version": "1.0",
+  "vault": "aigw-kit-vault",
+  "synced_at": null,
+  "supported_source_types": [
+    "git_repo",
+    "http_markdown",
+    "immutable_spec"
+  ],
+  "schema_notes": {
+    "upstreams": "Map of upstream_id -> {source_type, repo_or_url, track_mode, release_tag|commit_sha|etag|spec_version, impacted_modules}",
+    "files": "List of {upstream_id, upstream_path_or_url, local_path, fetched_at, sha256, impacted_modules}"
+  },
+  "upstreams": {},
+  "files": []
+}

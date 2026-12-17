@@ -23,6 +23,7 @@
 - 📂 **[Wiki 分层索引 (`wiki/index.md`)](wiki/index.md)**
 - 📜 **[知识卷操作审计日志 (`log.md`)](log.md)**
 - 📐 **[OKF v0.3 协议与编译规范 (`GEMINI.md`)](GEMINI.md)**
+- 🔄 **[上游权威信源漂移清单 (`upstream-manifest.json`)](upstream-manifest.json)**
 - 📈 **[Skill 演进与负向知识账本 (`wiki/skill-impact.md`)](wiki/skill-impact.md)**
 
 ---
@@ -42,6 +43,7 @@ aigw-kit-vault/
 ├── bases/              # Obsidian 原生动态视图 (.base)
 ├── index.md            # OKF v0.3 主目录索引
 ├── purpose.md          # Layer 0 战略锚点
+├── upstream-manifest.json # 上游权威信源版本与 SHA-256 漂移追踪清单
 ├── log.md              # 时序操作审计日志
 └── GEMINI.md           # 知识卷 Schema 与编译协议
 ```
