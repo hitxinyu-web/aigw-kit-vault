@@ -3,10 +3,11 @@ title: "OpenAI API Protocols (Responses & Chat Completions)"
 type: entity
 description: "OpenAI 官方 Responses API（POST /v1/responses）与 Chat Completions 协议实体，覆盖语义流事件、reasoning.effort、函数调用与前缀缓存。"
 created: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-28"
 tags:
   - entity/protocol
   - protocol/openai-responses
+  - protocol/openai-chat
   - depth/l2-operations
   - diataxis/reference
 status: stable
@@ -19,10 +20,13 @@ sources:
     resource: "/raw/openai-function-calling.md"
   - id: openai-prompt-caching
     resource: "/raw/openai-prompt-caching.md"
-generated: { by: "knowledge-compiler/antigravity", at: "2026-12-17T06:50:00Z" }
+  - id: openai-migrate-to-responses
+    resource: "/raw/openai-migrate-to-responses.md"
+generated: { by: "knowledge-compiler/antigravity", at: "2026-12-28T04:05:00Z" }
 aliases: ["Responses API", "POST /v1/responses", "Chat Completions"]
 x-kc-complements:
   - "/wiki/entities/anthropic-messages-api.md"
+  - "/wiki/entities/openai-chat-completions-api.md"
 ---
 
 # OpenAI API Protocols (Responses & Chat Completions)
@@ -46,6 +50,6 @@ x-kc-complements:
 - **Responses `instructions` 缓存陷阱**：GPT-6.2+ 中顶层 `instructions` 追加在 `input` 之后且不参与前缀缓存命中；可复用的系统指令应放在 `input` 首条 `developer` 消息中。
 
 ## 关联知识节点
-- **实体对照**：[Anthropic Messages API](anthropic-messages-api.md)
-- **原始信源**：[OpenAI 六维协议官方指南摘要](../sources/openai-six-dim-protocol-guides.md)
+- **实体对照**：[Anthropic Messages API](anthropic-messages-api.md) · [OpenAI Chat Completions API](openai-chat-completions-api.md)
+- **原始信源**：[OpenAI 六维协议官方指南摘要](../sources/openai-six-dim-protocol-guides.md) · [OpenAI Chat Completions 官方协议参考](../sources/openai-chat-completions-spec.md)
 - **全景综合**：[六维协议兼容性矩阵与 aigw probe 架构综合](../synthesis/six-dim-protocol-compatibility-matrix.md)

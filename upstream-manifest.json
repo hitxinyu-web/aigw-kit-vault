@@ -1,7 +1,7 @@
 {
   "manifest_version": "1.0",
   "vault": "aigw-kit-vault",
-  "synced_at": "2026-12-17T06:43:59Z",
+  "synced_at": "2026-12-28T04:01:35Z",
   "supported_source_types": [
     "git_repo",
     "http_markdown",
@@ -21,6 +21,15 @@
     "openai-docs": {
       "source_type": "http_markdown",
       "index_url": "https://developers.openai.com/llms.txt",
+      "track_mode": "etag_last_modified_and_sha256",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    "kimi-docs": {
+      "source_type": "http_markdown",
+      "index_url": "https://platform.kimi.com/docs/llms.txt",
       "track_mode": "etag_last_modified_and_sha256",
       "impacted_modules": [
         "probe",
@@ -192,6 +201,185 @@
       "sha256": "68fb0a314e92aa6deabcb9411963cc3fb126b4c252dadaf9e9c911ced46b9c14",
       "impacted_modules": [
         "probe"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/reference/chat-completions/overview.md",
+      "local_path": "raw/openai-chat-completions-overview.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"37e3d9ef74e56ca73b8ba52975359ad1\"",
+      "last_modified": "Sat, 26 Dec 2026 21:34:58 GMT",
+      "size_bytes": 1299,
+      "sha256": "d41c5c1eeee9b796f2d4015fa0db70d123588c53bc6fb871bd3939a5b72195c8",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create.md",
+      "local_path": "raw/openai-chat-completions-create.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"827ea0270e4a20101f9b49caa77a7162\"",
+      "last_modified": "Sat, 26 Dec 2026 20:38:10 GMT",
+      "size_bytes": 74120,
+      "sha256": "288238a37b373771367d8a9596b79f8560e15363b6626cd1cc9353691a93cf4b",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/streaming-events.md",
+      "local_path": "raw/openai-chat-completions-streaming-events.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"589d2d0736e907d226a1905a496baa4e\"",
+      "last_modified": "Sat, 26 Dec 2026 20:53:44 GMT",
+      "size_bytes": 16010,
+      "sha256": "906a15db7752ba7a7aca2c33291a80bf0acb5ee637461c00e31c6d1f2be09870",
+      "impacted_modules": [
+        "probe"
+      ]
+    },
+    {
+      "upstream_id": "openai-docs",
+      "upstream_url": "https://developers.openai.com/api/docs/guides/migrate-to-responses.md",
+      "local_path": "raw/openai-migrate-to-responses.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": "\"0d3b1a5ca46a8b3bc3e7fd60040006e9\"",
+      "last_modified": "Sat, 26 Dec 2026 20:38:02 GMT",
+      "size_bytes": 70763,
+      "sha256": "15d8de1a70b1cd683a3872a3ab7a0ee044c575ea301889ca0b095ae87a3088e8",
+      "impacted_modules": [
+        "probe",
+        "proxy",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/api/chat.md",
+      "local_path": "raw/kimi-chat-completions-api.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 19:53:12 GMT",
+      "size_bytes": 62882,
+      "sha256": "ae523d54f421e8b542fc08b35c8dfdc946da2c7b4e08d89da7d52d70c77899d0",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/api/models-overview.md",
+      "local_path": "raw/kimi-models-overview.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 19:53:13 GMT",
+      "size_bytes": 3237,
+      "sha256": "5640c9ef70fba0ba3c5e9f623b5bbf804be92711ba280589292f3cc8335f2a3f",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/use-thinking-models.md",
+      "local_path": "raw/kimi-thinking-models.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 20:00:02 GMT",
+      "size_bytes": 13859,
+      "sha256": "c7fb814b3092170cd2b55bb338c73444de42d4809cb960579d634f9b3493efb7",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/use-reasoning-effort.md",
+      "local_path": "raw/kimi-reasoning-effort.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 19:57:58 GMT",
+      "size_bytes": 3203,
+      "sha256": "39d51ec8696db49a80e69550c029f60ab53eb32b69bd6a082001840468379dee",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/utilize-the-streaming-output-feature-of-kimi-api.md",
+      "local_path": "raw/kimi-streaming-output.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 20:03:36 GMT",
+      "size_bytes": 44362,
+      "sha256": "6f2521a81f08c58d10f1a28b3052599af63c06aa1853814dc047d3b69c8b3d23",
+      "impacted_modules": [
+        "probe"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/use-kimi-api-to-complete-tool-calls.md",
+      "local_path": "raw/kimi-tool-calls.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 21:05:42 GMT",
+      "size_bytes": 32309,
+      "sha256": "f366532863ded4b17456bac774dbdcd148461b03d2ce9c1700e4773dbf0a4430",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/use-tool-choice.md",
+      "local_path": "raw/kimi-tool-choice.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 20:12:51 GMT",
+      "size_bytes": 5778,
+      "sha256": "0210d6762761c674c25adba79bbebefeeebb67d831109a25e49f85b9ac9efe15",
+      "impacted_modules": [
+        "probe",
+        "harness"
+      ]
+    },
+    {
+      "upstream_id": "kimi-docs",
+      "upstream_url": "https://platform.kimi.com/docs/guide/context-caching.md",
+      "local_path": "raw/kimi-context-caching.md",
+      "fetched_at": "2026-12-28T04:01:35Z",
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Sun, 27 Dec 2026 20:03:47 GMT",
+      "size_bytes": 13228,
+      "sha256": "001b82c7e7e726a9dd872e6eb49a5fb0034015ba847d22d9bb04d204306934ca",
+      "impacted_modules": [
+        "probe",
+        "harness"
       ]
     }
   ]

@@ -3,7 +3,7 @@ title: "Anthropic Messages API"
 type: entity
 description: "Anthropic 原生对话与推理协议（POST /v1/messages），涵盖 SSE 事件流、Extended/Adaptive Thinking、Tool Use 与 Prompt Caching。"
 created: "2026-12-17"
-updated: "2026-12-17"
+updated: "2026-12-28"
 tags:
   - entity/protocol
   - protocol/anthropic-messages
@@ -17,10 +17,11 @@ sources:
     resource: "/raw/anthropic-streaming.md"
   - id: anthropic-adaptive-thinking
     resource: "/raw/anthropic-adaptive-thinking.md"
-generated: { by: "knowledge-compiler/antigravity", at: "2026-12-17T06:50:00Z" }
+generated: { by: "knowledge-compiler/antigravity", at: "2026-12-28T04:10:00Z" }
 aliases: ["POST /v1/messages", "Messages API"]
 x-kc-complements:
   - "/wiki/entities/openai-api-protocols.md"
+  - "/wiki/entities/openai-chat-completions-api.md"
 ---
 
 # Anthropic Messages API
@@ -46,6 +47,6 @@ x-kc-complements:
 - **跨平台特性差异**：例如 Amazon Bedrock (`bedrock-runtime`) 不支持顶层自动 `cache_control`（返回 HTTP 400），仅支持块级显式断点。
 
 ## 关联知识节点
-- **实体对照**：[OpenAI API Protocols](openai-api-protocols.md)
+- **实体对照**：[OpenAI API Protocols](openai-api-protocols.md) · [OpenAI Chat Completions API](openai-chat-completions-api.md)
 - **原始信源**：[Anthropic Messages 与 Streaming 规范摘要](../sources/anthropic-messages-and-streaming-spec.md) · [Anthropic Thinking 与 Effort 规范摘要](../sources/anthropic-thinking-and-effort-spec.md) · [Anthropic Tool Use 与 Prompt Caching 规范摘要](../sources/anthropic-tool-use-and-caching-spec.md)
 - **全景综合**：[六维协议兼容性矩阵与 aigw probe 架构综合](../synthesis/six-dim-protocol-compatibility-matrix.md)
